@@ -1,0 +1,18 @@
+[
+  {
+    "id": "S-33",
+    "product": "filter-roll",
+    "buyer": "filter-station",
+    "deadline": "2026-12-07T12:00+08:00",
+    "agreedUnits": 580,
+    "clinicStock": 235
+  },
+  {
+    "id": "S-34",
+    "product": "filter-roll",
+    "buyer": "clinic-sim",
+    "deadline": "2026-12-07T15:00+08:00",
+    "agreedUnits": 290,
+    "clinicStock": 50
+  }
+]

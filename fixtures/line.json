@@ -1,0 +1,24 @@
+[
+  {
+    "id": "PL-10",
+    "company": "PAPER-S",
+    "district": "west",
+    "sharedGroup": "Stack-x",
+    "grade": "B",
+    "products": [
+      "filter-roll"
+    ],
+    "maxPerHour": 140
+  },
+  {
+    "id": "PL-11",
+    "company": "PAPER-S",
+    "district": "central",
+    "sharedGroup": "Stack-x",
+    "grade": "A",
+    "products": [
+      "filter-roll"
+    ],
+    "maxPerHour": 110
+  }
+]

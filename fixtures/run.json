@@ -1,0 +1,25 @@
+[
+  {
+    "id": "RUN-21",
+    "line": "PL-10",
+    "slot": "2026-12-06T12:00+08:00",
+    "units": 110,
+    "proofState": "已核实"
+  },
+  {
+    "id": "RUN-24",
+    "line": "PL-11",
+    "slot": "2026-12-06T16:00+08:00",
+    "units": 130,
+    "proofState": "待复核"
+  },
+  {
+    "id": "RUN-25",
+    "line": "PL-11",
+    "slot": "2026-12-06T16:00+08:00",
+    "units": 130,
+    "proofState": "已签收并核实",
+    "revises": "RUN-24",
+    "supply": "S-34"
+  }
+]

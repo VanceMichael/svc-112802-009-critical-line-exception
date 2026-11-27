@@ -1,0 +1,25 @@
+[
+  {
+    "id": "W-j1",
+    "alert": "WIN-11",
+    "version": 1,
+    "districts": [
+      "west"
+    ],
+    "fromAt": "2026-12-06T08:00+08:00",
+    "until": "2026-12-07T08:00+08:00",
+    "level": "red"
+  },
+  {
+    "id": "W-j2",
+    "alert": "WIN-11",
+    "version": 2,
+    "districts": [
+      "west",
+      "central"
+    ],
+    "fromAt": "2026-12-06T13:00+08:00",
+    "until": "2026-12-08T08:00+08:00",
+    "level": "red"
+  }
+]
