@@ -4,7 +4,8 @@
     "line": "PL-10",
     "slot": "2026-12-06T12:00+08:00",
     "units": 110,
-    "proofState": "已核实"
+    "proofState": "已核实",
+    "supply": "S-33"
   },
   {
     "id": "RUN-24",

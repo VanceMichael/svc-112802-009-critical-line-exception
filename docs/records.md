@@ -10,3 +10,4 @@
 | `line.json` | district 表示生产归属区，products 列出可生产项目，sharedGroup 是不同线共用的限额组 |
 | `supply.json` | deadline 之前需求侧要取得 agreedUnits，clinicStock 是确认已可用量 |
 | `run.json` | units 指该班次产生的合格产量，proofState 表示记录是否已由园区核实 |
+| `limit.json` | group 指共享排口对应组，maxUnits 给出桌面演练期间每小时的产量上限 |

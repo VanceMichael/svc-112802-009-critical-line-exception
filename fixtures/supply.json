@@ -5,7 +5,8 @@
     "buyer": "filter-station",
     "deadline": "2026-12-07T12:00+08:00",
     "agreedUnits": 580,
-    "clinicStock": 235
+    "clinicStock": 235,
+    "inTransitUnits": 55
   },
   {
     "id": "S-34",
@@ -13,6 +14,7 @@
     "buyer": "clinic-sim",
     "deadline": "2026-12-07T15:00+08:00",
     "agreedUnits": 290,
-    "clinicStock": 50
+    "clinicStock": 50,
+    "inTransitUnits": 0
   }
 ]
